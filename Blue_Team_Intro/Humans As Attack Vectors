@@ -1,0 +1,51 @@
+Objectives
+-Learn the role of the human element in cyber security
+-Understand the SOC role in detecting and mitigating attacks
+-Practice the acquired knowledge in two realistic scenarios
+
+-Humans are targeted because of the access they can provide - to websites, mailboxes, or databases. Some threat actors hunt for a specific access, while others are not so selective and just breach as many accounts as they can and decide how to use them later. 
+
+-Here are just a few examples of what threat actors hope for when trying to breach humans:
+
+Attack Example	                                Next Step of Attackers
+Breach Google account of the HR manager	        Steal and sell the entire employee database
+Trick a wealthy person into running malware   	Hijack a web banking session from their PC
+Breach the IT administrator's                   VPN account	Access the heart of a big corporate network
+Trick a government worker into sharing secrets	Use the information to simplify the next attacks
+
+
+1)What or who is the weakest link in cyber security? ->Humans
+
+2)What do attackers seek when targeting humans in a cyberattack? ->Access
+
+
+-Attacks targeting humans share a common trait: they rely on manipulating the victim into helping the attacker, whether knowingly or not. This tactic is known as social engineering, and it works by exploiting human psychology rather than technical flaws. 
+
+-For the tactic to succeed, it is designed to be:
+
+-Trustworthy: The attacker must appear legitimate so the victim trusts them
+-Emotional: The attack must trigger feelings like urgency, fear, or curiosity
+
+3)What is the name of an attack tactic that manipulates human psychology? ->Social Engineering
+
+4)Which social engineering method is about pretending to be someone else? ->Impersonation
+
+Defending against threats involves two key tasks: Mitigation and Detection. Mitigation aims to prevent or reduce the chance and impact of attacks, for example by training employees or deploying a good anti-phishing solution.
+
+Mitigation	                              Description
+Anti-phishing solution	                  SOC routine becomes easier with a tool that blocks phishing emails before the users even notice
+
+Antivirus / EDR solution	                A reliable antivirus on all corporate hosts is a great measure to prevent humans from running malware
+
+"Trust but verify" principle	            Instruct your employees how to detect deepfakes and verify suspicious requests from "CEO" or "IT"
+
+Security awareness training	              Teach your employees how to detect phishing and reinforce training through phishing simulations
+
+
+
+5)Which process is aimed at preventing or reducing the chance of an attack?  ->Mitigation
+
+6)Which mitigation measure is about training employees in cyber security?  ->Secirity Awarwness Training
+
+https://tryhackme.com/room/humansattackvectors?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&share_date=2026-12-01&sharerId=69dcf663c47fa6a4ae7822a8
+
