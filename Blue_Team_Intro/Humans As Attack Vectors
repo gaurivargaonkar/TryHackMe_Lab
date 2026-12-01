@@ -30,7 +30,8 @@ Trick a government worker into sharing secrets	Use the information to simplify t
 
 4)Which social engineering method is about pretending to be someone else? ->Impersonation
 
-Defending against threats involves two key tasks: Mitigation and Detection. Mitigation aims to prevent or reduce the chance and impact of attacks, for example by training employees or deploying a good anti-phishing solution.
+Defending against threats involves two key tasks: Mitigation and Detection. 
+Mitigation aims to prevent or reduce the chance and impact of attacks, for example by training employees or deploying a good anti-phishing solution.
 
 Mitigation	                              Description
 Anti-phishing solution	                  SOC routine becomes easier with a tool that blocks phishing emails before the users even notice
