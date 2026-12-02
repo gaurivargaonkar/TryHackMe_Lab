@@ -1,6 +1,6 @@
 # TryHackMe_Lab
 #Blue Team Introduction
-1)[Human As Attack Vectors](Blue_Team_Intro/Humans As Attack Vectors)
+1)[Human As Attack Vectors](./Blue_Team_Intro/Humans As Attack Vectors)
   
   [TryHackMe Lab](https://tryhackme.com/room/humansattackvectors?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&share_date=2026-12-01&sharerId=69dcf663c47fa6a4ae7822a8)
 
