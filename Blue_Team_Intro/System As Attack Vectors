@@ -1,0 +1,20 @@
+Definition of System
+Where do the banks store your cards, or where are your emails stored? The answer - on a system: a physical server, a lab machine, or a cloud platform like Microsoft 365. Protecting such systems is crucial: if the attackers breach one user's mailbox via phishing, they compromise a single mailbox, but if they breach a mail server, they now control all thousands of mailboxes. Each system type can have a different value for threat actors, for example:
+
+Breached System	Attack Value
+A personal laptop of a school student	Steal Steam profile and add the PC to a botnet
+A laptop of the bank's senior IT administrator	Get access to the internal banking systems
+A mail server of a criminal law company	Dump all mailboxes and blackmail the victim 
+A server at the heart of an industrial network	Encrypt the whole network with ransomware
+A government website management panel	Damage the website content (defacement / activism)
+
+Supply Chain
+Your PC is home to hundreds of apps, including web browsers, messengers, development, and entertainment software. Every app depends on thousands of libraries. If threat actors manage to breach one of the apps or libraries and push an update to all its users, all of them will be compromised. This technique is called a supply chain attack. The most famous examples are the SolarWinds and 3CX breaches which affected thousands of companies.
+
+
+Software Vulnerabilities
+Every piece of software has flaws, but some take years to be discovered. For example, Shellshock, a major Linux vulnerability, existed since 1992 but wasn't found until 2014. In the worst-case scenario, attackers discover the vulnerability before anyone else. This is known as a zero-day, and only your SOC skills can determine whether it gets detected in time.
+
+Once a vulnerability is made public, it is assigned a Common Vulnerabilities and Exposures (CVE) number. From that moment, it's a race: attackers develop exploits while defenders rush to update their systems. 
+
+[System As Attack Vectors](https://tryhackme.com/room/systemsattackvectors?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&share_date=2026-12-02&sharerId=69dcf663c47fa6a4ae7822a8)
