@@ -5,3 +5,11 @@ Blue Team Introduction
 
 
 2)[System As Attack Vectors](./Blue_Team_Intro/System_As_Attack_Vectors) ([TryHackMe Lab](https://tryhackme.com/room/systemsattackvectors?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&share_date=2026-12-02&sharerId=69dcf663c47fa6a4ae7822a8))
+
+
+SOC Team Internals
+
+1)[SOC L1 Alert Triage](./) ([TryHackMe Lab](https://tryhackme.com/room/socl1alerttriage?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&share_date=2026-12-04&sharerId=69dcf663c47fa6a4ae7822a8))
+
+
+2)[SOC Alert Reporting](./) ([TryHackMe Lab](https://tryhackme.com/room/socl1alertreporting?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&share_date=2026-12-04&sharerId=69dcf663c47fa6a4ae7822a8))
