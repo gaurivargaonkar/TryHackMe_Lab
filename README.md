@@ -9,7 +9,7 @@ Blue Team Introduction
 
 SOC Team Internals
 
-1)[SOC L1 Alert Triage](./) ([TryHackMe Lab](https://tryhackme.com/room/socl1alerttriage?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&share_date=2026-12-04&sharerId=69dcf663c47fa6a4ae7822a8))
+1)[SOC L1 Alert Triage](./Soc_Team_Internals/SOC_L1_Alert_Triage) --> ([TryHackMe Lab](https://tryhackme.com/room/socl1alerttriage?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&share_date=2026-12-04&sharerId=69dcf663c47fa6a4ae7822a8))
 
 
-2)[SOC Alert Reporting](./) ([TryHackMe Lab](https://tryhackme.com/room/socl1alertreporting?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&share_date=2026-12-04&sharerId=69dcf663c47fa6a4ae7822a8))
+2)[SOC Alert Reporting](./Soc_Team_Internals/Soc_Alert_Reporting) --> ([TryHackMe Lab](https://tryhackme.com/room/socl1alertreporting?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&share_date=2026-12-04&sharerId=69dcf663c47fa6a4ae7822a8))
