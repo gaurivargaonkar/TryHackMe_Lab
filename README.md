@@ -18,4 +18,4 @@ SOC Team Internals
 3)[SOC Workbook and Lookup](./Soc_Team_Internals/SOC_Workbook_And_Lookup) --> ([TryHackMe Lab](https://tryhackme.com/room/socworkbookslookups?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-04&sharerId=69dcf663c47fa6a4ae7822a8))
 
 
-3)[SOC Metrics and Objectives](./Soc_Team_Internals/SOC_Metrics_and_Objectives) --> ([TryHackMe Lab](https://tryhackme.com/room/socmetricsobjectives?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-05&sharerId=69dcf663c47fa6a4ae7822a8))
+4)[SOC Metrics and Objectives](./Soc_Team_Internals/SOC_Metrics_and_Objectives) --> ([TryHackMe Lab](https://tryhackme.com/room/socmetricsobjectives?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-05&sharerId=69dcf663c47fa6a4ae7822a8))
